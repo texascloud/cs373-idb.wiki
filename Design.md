@@ -12,28 +12,48 @@ The purpose of the RESTful API for the Games Observatory is to provide users a w
 *Sample Response:*
 
 ```
-[
-       {
-            "title": "Fallout 3",
-            "genre": ["Shooter", "Role-Playing (RPG)"],
-            "developers": ["Bethesda Game Studios"],
-            "publishers": ["Zenimax Media", "Bethesda Softworks"],
-            "consoles": ["Microsoft Windows", "Playstation 3", "Xbox 360"],
-            "year": 2008,
-            "rating": 87,
-            "id": 15
-        },
-        
-        {
-            "title": "The Last of Us",
-            "genre": ["Adventure"],
-            "developers": ["Naughty Dog"],
-            "publishers": ["Sony Computer Entertainment"],
-            "consoles": ["Playstation 3"],
-            "year": 2013,
-            "rating": 93,
-            "id": 1009
-       }
+[  
+    {  
+        "title":"Fallout 3",
+        "genre":[  
+            "Shooter",
+            "Role-Playing (RPG)"
+        ],
+        "developers":[  
+            "Bethesda Game Studios"
+        ],
+        "publishers":[  
+            "Zenimax Media",
+            "Bethesda Softworks"
+        ],
+        "consoles":[  
+            "Microsoft Windows",
+            "Playstation 3",
+            "Xbox 360"
+        ],
+        "year":2008,
+        "rating":87,
+        "id":15
+    },
+
+    {  
+        "title":"The Last of Us",
+        "genre":[  
+            "Adventure"
+        ],
+        "developers":[  
+            "Naughty Dog"
+        ],
+        "publishers":[  
+            "Sony Computer Entertainment"
+        ],
+        "consoles":[  
+            "Playstation 3"
+        ],
+        "year":2013,
+        "rating":93,
+        "id":1009
+    }
 ]
 ```
 
@@ -47,17 +67,29 @@ The purpose of the RESTful API for the Games Observatory is to provide users a w
 
 *Note: Assuming id = 15*
 ```
-[
-       {
-            "title": "Fallout 3",
-            "genre": ["Shooter", "Role-Playing (RPG)"],
-            "developers": ["Bethesda Game Studios"],
-            "publishers": ["Zenimax Media", "Bethesda Softworks"],
-            "consoles": ["Microsoft Windows", "Playstation 3", "Xbox 360"],
-            "year": 2008,
-            "rating": 87,
-            "id": 15
-        }
+[  
+    {  
+        "title":"Fallout 3",
+        "genre":[  
+            "Shooter",
+            "Role-Playing (RPG)"
+        ],
+        "developers":[  
+            "Bethesda Game Studios"
+        ],
+        "publishers":[  
+            "Zenimax Media",
+            "Bethesda Softworks"
+        ],
+        "consoles":[  
+            "Microsoft Windows",
+            "Playstation 3",
+            "Xbox 360"
+        ],
+        "year":2008,
+        "rating":87,
+        "id":15
+    }
 ]
 ```
 ## Companies
@@ -69,12 +101,54 @@ Companies include both the developers who make games and the publishers who dist
 + **Type of Request:** GET 
 + **Description:** Allows the user to retrieve a list of all companies from the website in JSON file format.
 
+*Sample Response:*
+
+```
+[  
+    {  
+        "name":"Blizzard Entertainment",
+        "type":"Both",
+        "founded":1994,
+        "avg_rating":86,
+        "num_developed":27,
+        "num_published":25,
+        "id":51
+    },
+
+    {  
+        "name":"Bethesda Softworks",
+        "type":"Both",
+        "founded":1986,
+        "avg_rating":79,
+        "num_developed":10,
+        "num_published":66,
+        "id":28
+    }
+]
+```
+
 ### Specific Company Endpoint
 + **URL:** findgamesfor.me/companies/{id}
-+ **Parameters:** id of the game
++ **Parameters:** id of the company
 + **Type of Request:** GET 
 + **Description:** Allows the user to retrieve a specific company from the website in JSON file format.
 
+*Sample Response:*
+
+*Note: Assuming id = 51*
+```
+[  
+    {  
+        "name":"Blizzard Entertainment",
+        "type":"Both",
+        "founded":1994,
+        "avg_rating":86,
+        "num_developed":27,
+        "num_published":25,
+        "id":51
+    }
+]
+```
 ## Timeline
 The timeline is a representation of games over a period of years.
 
