@@ -1,9 +1,9 @@
-[Title](https://github.com/CamelBackNotation/cs373-idb/wiki/Title)
+[**Title**](https://github.com/CamelBackNotation/cs373-idb/wiki/Title)
 
-[Introduction](https://github.com/CamelBackNotation/cs373-idb/wiki/Introduction)
+[**Introduction**](https://github.com/CamelBackNotation/cs373-idb/wiki/Introduction)
 
-[Design](https://github.com/CamelBackNotation/cs373-idb/wiki/Design)
+[**Design**](https://github.com/CamelBackNotation/cs373-idb/wiki/Design)
 
-[Tools](https://github.com/CamelBackNotation/cs373-idb/wiki/Tools)
+[**Tools**](https://github.com/CamelBackNotation/cs373-idb/wiki/Tools)
 
-[Hosting](https://github.com/CamelBackNotation/cs373-idb/wiki/Hosting)
+[**Hosting**](https://github.com/CamelBackNotation/cs373-idb/wiki/Hosting)
