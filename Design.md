@@ -21,7 +21,7 @@ The purpose of the RESTful API for the Games Observatory is to provide users a w
             "consoles": ["Microsoft Windows", "Playstation 3", "Xbox 360"],
             "year": 2008,
             "rating": 87,
-            "id": 
+            "id": 15
         },
         
         {
@@ -32,7 +32,7 @@ The purpose of the RESTful API for the Games Observatory is to provide users a w
             "consoles": ["Playstation 3"],
             "year": 2013,
             "rating": 93,
-            "id": 
+            "id": 1009
        }
 ]
 ```
@@ -43,6 +43,23 @@ The purpose of the RESTful API for the Games Observatory is to provide users a w
 + **Type of Request:** GET 
 + **Description:** Allows the user to retrieve a specific game from the website in JSON file format.
 
+*Sample Response:*
+
+*Note: Assuming id = 15*
+```
+[
+       {
+            "title": "Fallout 3",
+            "genre": ["Shooter", "Role-Playing (RPG)"],
+            "developers": ["Bethesda Game Studios"],
+            "publishers": ["Zenimax Media", "Bethesda Softworks"],
+            "consoles": ["Microsoft Windows", "Playstation 3", "Xbox 360"],
+            "year": 2008,
+            "rating": 87,
+            "id": 15
+        }
+]
+```
 ## Companies
 Companies include both the developers who make games and the publishers who distribute them. Indie studios will not have a publisher.
 
