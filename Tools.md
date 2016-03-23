@@ -1,15 +1,16 @@
 ## Front-End
 + **[ReactJS](http://facebook.github.io/react/)**
 + **[Bootstrap](http://getbootstrap.com/)**
-+ **[Flask](http://flask.pocoo.org/)**
 
 ## Back-End
++ **[Flask](http://flask.pocoo.org/)**
 
 ## Embedding-Media Services
 
 ## APIs Used
-+ **Apiary**
++ **[Apiary](https://apiary.io/)**
 + **[IGDB](https://www.igdb.com/api)**
+
 ## Database Modeling
 + **[SQLAlchemy](http://www.sqlalchemy.org)**
 
