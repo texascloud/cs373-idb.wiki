@@ -34,6 +34,6 @@ The timeline is a representation of games over a period of years.
 
 ### Specific Timeline
 + **URL:** findgamesfor.me/timeline/{startYear}-{endYear}
-+ **Parameters:** startYear (inclusive), endYear (exclusive)
++ **Parameters:** startYear (inclusive), endYear (inclusive)
 + **Type of Request:** GET 
 + **Description:** Allows the user to retrieve a list the games between a specific period of time in JSON file format.
