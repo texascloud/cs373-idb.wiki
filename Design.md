@@ -9,6 +9,34 @@ The purpose of the RESTful API for the Games Observatory is to provide users a w
 + **Type of Request:** GET 
 + **Description:** Allows the user to retrieve a list of all the games on the website in JSON file format.
 
+*Sample Response:*
+
+```
+[
+       {
+            "title": "Fallout 3",
+            "genre": ["Shooter", "Role-Playing (RPG)"],
+            "developers": ["Bethesda Game Studios"],
+            "publishers": ["Zenimax Media", "Bethesda Softworks"],
+            "consoles": ["Microsoft Windows", "Playstation 3", "Xbox 360"],
+            "year": 2008,
+            "rating": 87,
+            "id": 
+        },
+        
+        {
+            "title": "The Last of Us",
+            "genre": ["Adventure"],
+            "developers": ["Naughty Dog"],
+            "publishers": ["Sony Computer Entertainment"],
+            "consoles": ["Playstation 3"],
+            "year": 2013,
+            "rating": 93,
+            "id": 
+       }
+]
+```
+
 ### Specific Game Endpoint
 + **URL:** findgamesfor.me/games/{id}
 + **Parameters:** id of the game
