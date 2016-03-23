@@ -33,7 +33,7 @@ The purpose of the RESTful API for the Games Observatory is to provide users a w
         ],
         "year":2008,
         "rating":87,
-        "id":15
+        "id":1
     },
 
     {  
@@ -52,7 +52,7 @@ The purpose of the RESTful API for the Games Observatory is to provide users a w
         ],
         "year":2013,
         "rating":93,
-        "id":1009
+        "id":2
     }
 ]
 ```
@@ -65,7 +65,7 @@ The purpose of the RESTful API for the Games Observatory is to provide users a w
 
 *Sample Response:*
 
-*Note: Assuming id = 15*
+*Note: Assuming id = 2*
 ```
 [  
     {  
@@ -88,7 +88,7 @@ The purpose of the RESTful API for the Games Observatory is to provide users a w
         ],
         "year":2008,
         "rating":87,
-        "id":15
+        "id": 2
     }
 ]
 ```
@@ -112,7 +112,7 @@ Companies include both the developers who make games and the publishers who dist
         "avg_rating":86,
         "num_developed":27,
         "num_published":25,
-        "id":51
+        "id":1
     },
 
     {  
@@ -122,7 +122,7 @@ Companies include both the developers who make games and the publishers who dist
         "avg_rating":79,
         "num_developed":10,
         "num_published":66,
-        "id":28
+        "id":2
     }
 ]
 ```
@@ -135,7 +135,7 @@ Companies include both the developers who make games and the publishers who dist
 
 *Sample Response:*
 
-*Note: Assuming id = 51*
+*Note: Assuming id = 2*
 ```
 [  
     {  
@@ -145,7 +145,7 @@ Companies include both the developers who make games and the publishers who dist
         "avg_rating":86,
         "num_developed":27,
         "num_published":25,
-        "id":51
+        "id":2
     }
 ]
 ```
