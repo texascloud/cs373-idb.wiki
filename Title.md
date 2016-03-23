@@ -1,5 +1,4 @@
-> **Warning:** This wiki contains pure awesomeness. Please view at your own risk.
-
+# Games Observatory
 ## Web App
 * [Game Observatory](http://findgamesfor.me)
 
