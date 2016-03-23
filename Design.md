@@ -88,7 +88,7 @@ The purpose of the RESTful API for the Games Observatory is to provide users a w
         ],
         "year":2008,
         "rating":87,
-        "id": 2
+        "id":2
     }
 ]
 ```
