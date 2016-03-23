@@ -1,4 +1,5 @@
 # Games Observatory
+
 ## Web App
 * [Game Observatory](http://findgamesfor.me)
 
