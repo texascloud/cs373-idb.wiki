@@ -19,8 +19,6 @@
 
 + **[Apiary](https://apiary.io/)**
 
-+ **[Giant Bomb](http://www.giantbomb.com/api/)**
-
 + **[IGDB](https://www.igdb.com/api)**
 
 ## Database Modeling
