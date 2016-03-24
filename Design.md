@@ -182,15 +182,15 @@ The timeline is a representation of games over a period of years.
 ]
 ```
 
-# Models
+# Models and Tables
 
 ![yUML](http://yuml.me/662ee5ae)
 
 UML model diagram
 
-## Company Table
+## Company Model
 
-This table will contain both the developers and publishers of games with information such as the year the company is founded, how many games they have released and published, and their average rating. In the future, there will be information stored distinguishing developers and publishers in the databases.
+This model will contain both the developers and publishers of games with information such as the year the company is founded, how many games they have released and published, and their average rating. In the future, there will be information stored distinguishing developers and publishers in the databases.
 
 ### Parameters
 
@@ -202,9 +202,9 @@ This table will contain both the developers and publishers of games with informa
 + Year_founded - The year this company was founded.
 + Games - The games associated with this company. This data is retrieved using the association table.
 
-## Year Table
+## Year Model
 
-The Year Table holds all the information regarding statistics for each year. 
+The Year model holds all the information regarding statistics for each year. 
 
 ### Parameters
 
@@ -213,3 +213,25 @@ The Year Table holds all the information regarding statistics for each year.
 + Most_popular_genre - The most popular genre for the given year. For example, if 100 out of 150 games in the year 2000 were "RPG", then the most popular genre would be the "RPG" genre.
 + Avg_rating - The average rating of all games for the given year.
 + Num_companies_founded - The number of companies that were founded this specific year.
+
+## Game Model
+
+The Game model contains information regarding all games. Currently, IGDB's API will be used to populate this table as well as the Company table.
+
+### Parameters
+
++ ID - ID of the game object. The ID will self-increment as we add more values into the Game table.
++ Name - Name of the game. The IGDB API also pulls information like alternate names for the game, which may be integrated in a future project release.
++ Genre - The genre(s) of the game. This will be stored with a joining table or a string table in the future. Currently, we are storing them as a comma-delimited string for the sake of the models.py file and the tests.py file.
++ Console - The console(s) the game was released on. This data is in a similar situation to genre because it is currently being stored as a string.
++ Rating - The rating the game received. This rating is pulled from IGDB, just like the other information regarding games.
++ Companies - The companies who developed and published the game. This information will be populated using a combination of the association table and the IGDB API. Currently, the model assumes that the association table is properly filled with the right IDs.
+
+## Association Table
+
+The Association table will be the link for the many-to-many relationships between games and companies.
+
+### Parameters
+
++ Game_id - The ID of the game associated with this relationship.
++ Company_id - The ID of the company associated with this game.
