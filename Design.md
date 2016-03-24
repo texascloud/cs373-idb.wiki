@@ -185,3 +185,31 @@ The timeline is a representation of games over a period of years.
 # Models
 
 ![yUML](http://yuml.me/662ee5ae)
+
+UML model diagram
+
+## Company Table
+
+This table will contain both the developers and publishers of games with information such as the year the company is founded, how many games they have released and published, and their average rating. In the future, there will be information stored distinguishing developers and publishers in the databases.
+
+### Parameters
+
++ ID - ID of the company. This variable self-increments.
++ Name - The name of the company.
++ Num_developed - The number of games this company has developed.
++ Num_published - The number of games this company has published.
++ Avg_rating - The average rating of all the games this company is associated with.
++ Year_founded - The year this company was founded.
++ Games - The games associated with this company. This data is retrieved using the association table.
+
+## Year Table
+
+The Year Table holds all the information regarding statistics for each year. 
+
+### Parameters
+
++ Year_id - ID of the year object. Because a year number is unique, the year_id is equivalent to the year. For example, the year 1998 would have a year_id of 1998 as well.
++ Num_games - The number of games released for the given year.
++ Most_popular_genre - The most popular genre for the given year. For example, if 100 out of 150 games in the year 2000 were "RPG", then the most popular genre would be the "RPG" genre.
++ Avg_rating - The average rating of all games for the given year.
++ Num_companies_founded - The number of companies that were founded this specific year.
