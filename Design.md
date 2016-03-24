@@ -7,7 +7,7 @@ The purpose of the RESTful API for the Games Observatory is to provide users a w
 + **URL:** findgamesfor.me/games
 + **Parameters:** None 
 + **Type of Request:** GET 
-+ **Description:** Allows the user to retrieve a list of all the games on the website in JSON file format.
++ **Description:** Allows the user to retrieve a list of year information from the website in JSON file format.
 
 *Sample Response:*
 
