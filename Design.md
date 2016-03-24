@@ -181,3 +181,7 @@ The timeline is a representation of games over a period of years.
     }
 ]
 ```
+
+# Models
+
+![yUML](http://yuml.me/662ee5ae)
