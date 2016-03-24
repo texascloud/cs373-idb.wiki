@@ -13,6 +13,8 @@
 
 ## Embedding-Media Services
 
++ **Images**
+
 ## APIs Used
 
 ![Apiary](http://cdn-metalogo.pearltrees.com/a2/bb/a2bb062b85158eff25d9efc437fd6aa4-pearlsquare.jpg?v=2)
