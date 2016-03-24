@@ -157,3 +157,27 @@ The timeline is a representation of games over a period of years.
 + **Parameters:** startYear (inclusive), endYear (inclusive)
 + **Type of Request:** GET 
 + **Description:** Allows the user to retrieve a list the games between a specific period of time in JSON file format.
+
+*Sample Response:*
+
+*Note: Assuming startYear = 2013 and endYear = 2014*
+
+```
+[
+    {
+        "year": 2013,
+        "num_games": 2000,
+        "most_popular_genre": "FPS",
+        "avg_rating": 8.6,
+        "num_companies_founded": 5000
+    },
+            
+    {
+        "year": 2014,
+        "num_games": 1900,
+        "most_popular_genre": "RPG",
+        "avg_rating": 9.0,
+        "num_companies_founded": 3000
+    }
+]
+```
