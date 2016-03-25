@@ -124,8 +124,18 @@ To view your running docker processes, you can run ```docker ps -a``` to view th
 
 After spinning up a carina cluster called binarygames. We gained access to the cluster using the carina CLI tools which can be found at <https://github.com/getcarina/carina>.  These tools helped us manage our clusters and our access information at getcarina.com. This was really helpful when testing the application because we often needed to remove and test different containers within our particular cluster. 
 
-After gaining access to our cluster, we used the docker toolbox which can be found at <https://docs.docker.com/mac/step_one/>. This toolbox allows us to create our actual images and manage our docker containers. We ended up using the command below
+After gaining access to our cluster, we used the docker toolbox which can be found at <https://docs.docker.com/mac/step_one/>. This toolbox allows us to create our actual images and manage our docker containers. We ended up using the commands below in order to create a running instance of our docker app. This was our "Plan B"
 
-docker network create 
+`docker network create binary` 
+`docker run --name binarygames --net binary  -it --publish 80:5000 python 3.5 /bin/bash`
+`git clone https://git/repository.git`
+`cd \repo\name`
+`pip install -r requirements.txt`
+`python3 run.py`
 
-`docker run --name binary games - -it --publish 80:5000 python 3.5 /bin/bash`
+We then exited and ran the container as headless using the ctrl+p and ctrl+q commands. We followed this with the following command to make sure that docker was routing requests to the right port.
+
+`docker port binarygames 5000`
+
+This command returns a specific ip address that you can use to access your application. 
+
