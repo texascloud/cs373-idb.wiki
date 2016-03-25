@@ -29,36 +29,36 @@
 
 ## Data Modeling
 
-+ **[yUML](http://yuml.me/)**
++ **[yUML](http://yuml.me/)** - With yUML we were able to diagram the data that we will be using for our website. We represent each category with a model, and we have a table to connect many-to-many relationships between games and companies. This tool makes it easier to visualize the data and the interactions between the various objects.
 
 ## Server and Hosting
 
 ![Rackspace](http://ddf912383141a8d7bbe4-e053e711fc85de3290f121ef0f0e3a1f.r87.cf1.rackcdn.com/Rackspace_Cloud_Company_Logo_250x250.jpg)
 
-+ **[Rackspace](http://www.rackspace.com/)**
++ **[Rackspace](http://www.rackspace.com/)** - Rackspace is the means by which we are hosting our website. Rackspace provides the computing server power we need for the website to be constantly online.
 
 ![Docker](https://www.cloudwatt.com/fr/images/applications/logos/docker.png)
 
-+ **[Docker] (https://www.docker.com/)**
++ **[Docker] (https://www.docker.com/)** - Docker allows our website to be held in a self-contained environment known as a container. Using Docker/Carina along with Rackspace lets us host the website. There are many ways to use Docker; our simplified approach treats it similar to a VM.
 
 ## Continuous Integration
 
 ![Travis CI](http://tattoocoder.azurewebsites.net/content/images/2015/11/travis-logo.png)
 
-+ **[Travis CI](https://travis-ci.org/)**
++ **[Travis CI](https://travis-ci.org/)** - Travis CI's continuous integration means that whenever our code is pushed to GitHub, it is tested in a virtual environment. Continuous integration will give us a constant check for our code, and when Travis reports a successful run, we can merge with the master branch and push those changes.
 
 ## Collaboration
 
 ![Slack](https://int-dir.s3.amazonaws.com/uploads/2316_2316_huge-slack-logo-with-transparency.png)
 
-+ **[Slack](https://slack.com/)**
++ **[Slack](https://slack.com/)** - Slack is a collaboration tool that works well with software development. By hooking Slack with our repository, we get constant reminders when code is pushed. It also allows us to easily communicate in a group environment with multiple "channels" of communication. 
 
 ![Github](http://mindthegab.com/wp-content/uploads/2014/07/Github_logo.jpg)
 
-+ **[Github](https://github.com/)**
++ **[Github](https://github.com/)** - GitHub provides a hosting location for our repository as well as this wiki. Combined with Slack and Apiary, GitHub becomes a very strong tool for coordinating issues, maintaining code, and working with a team.
 
 ## Other
 
 ![Postman](https://beta.getpostman.com/images/postman-logo-variant.141b24c.png?dateline=1435599173)
 
-+ **[Postman](https://www.getpostman.com/)**
++ **[Postman](https://www.getpostman.com/)** - Postman makes it easy to test the REST API of IGDB.com with a simple interface. By attaching the API key for IGDB to our requests, Postman is able to retrieve the JSON in a good format for reading. Postman will be even more useful once we implement our REST API.
