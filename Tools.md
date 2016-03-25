@@ -1,7 +1,7 @@
 ## Front-End
 ![ReactJs](https://www.toptal.com/uploads/blog/category/logo/291/react.png)
 
-+ **[ReactJS](http://facebook.github.io/react/)** - ReactJS allows html to be populated in Javascript. By using a div id, ReactJS is able to update the div in the HTML with the actual contents. This content is currently static, but once it is hooked up to the Python backend, we will pull information from the IGDB API in order to populate tables, game information, and much of the website.
++ **[ReactJS](http://facebook.github.io/react/)** - ReactJS allows html to be populated in Javascript. By using a div id, ReactJS is able to update the div in the HTML with the actual contents. This HTML content is currently static, but once it is hooked up to the Python backend, we will pull information from the IGDB API in order to populate tables, game information, and much of the website.
 
 ![Bootstrap](http://i2.wp.com/wptavern.com/wp-content/uploads/2014/02/bootstrap.png)
 
