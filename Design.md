@@ -214,6 +214,8 @@ The Year model holds all the information regarding statistics for each year.
 + Avg_rating - The average rating of all games for the given year.
 + Num_companies_founded - The number of companies that were founded this specific year.
 
+* Note: Website uses who_made_games for now to show companies involved in games*
+
 ## Game Model
 
 The Game model contains information regarding all games. Currently, IGDB's API will be used to populate this table as well as the Company table.
