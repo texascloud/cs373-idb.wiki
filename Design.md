@@ -214,7 +214,7 @@ The Year model holds all the information regarding statistics for each year.
 + Avg_rating - The average rating of all games for the given year.
 + Num_companies_founded - The number of companies that were founded this specific year.
 
-* Note: Website uses who_made_games for now to show companies involved in games *
+*Note: Website uses who_made_games for now to show companies involved in games*
 
 ## Game Model
 
