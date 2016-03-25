@@ -12,3 +12,4 @@ Our website contains several content categories: games, companies, and, lastly, 
 + A user would like to see dominant game genres over time.
 + A user would like to see rating trends over the years.
 + A user wants to fact check information about a specific game.
++ A user wants to find the games a company published versus the games they had developed.
