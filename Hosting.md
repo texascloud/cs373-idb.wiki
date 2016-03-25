@@ -117,7 +117,7 @@ Run the application with ```$ docker-compose up```
 Make it visible by connecting to port 80 ```$ docker port pythonwebapp_lb 80```
 
 
-To view your running docker processes, you can run ```docker ps -a``` to view them. If you want to remove a specific docker, run ```docker rm , *<hashcode of docker>*
+To view your running docker processes, you can run ```docker ps -a``` to view them. If you want to remove a specific docker, run ```docker rm *<hashcode of docker>*```
 
 ## Our Solution
 ![carina](http://s8.postimg.org/pw069t4md/Screenshot_2016_03_24_20_00_02.png)
