@@ -27,6 +27,8 @@
 
 + **[Flask SQLAlchemy](http://flask-sqlalchemy.pocoo.org/2.1/)** - Flask SQLAlchemy gives us the ability to represent databases in Python using an easy class framework. This version is a port of the real [SQLAlchemy](http://www.sqlalchemy.org/).
 
++ **[MySQL](http://www.mysql.com/common/logos/logo-mysql-170x115.png)** - [MySQL](http://www.mysql.com) is the relational database management we use to create our relations.
+
 ## Data Modeling
 
 + **[yUML](http://yuml.me/)** - With yUML we were able to diagram the data that we will be using for our website. We represent each category with a model, and we have a table to connect many-to-many relationships between games and companies. This tool makes it easier to visualize the data and the interactions between the various objects.
