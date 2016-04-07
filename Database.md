@@ -16,6 +16,8 @@ apt-get install mysql-server
 ### Using MySQL Server
 
 Mac OS X:
+
+
 To start the server:
 ```
 mysql.server start
