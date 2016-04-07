@@ -27,7 +27,8 @@
 
 + **[Flask SQLAlchemy](http://flask-sqlalchemy.pocoo.org/2.1/)** - Flask SQLAlchemy gives us the ability to represent databases in Python using an easy class framework. This version is a port of the real [SQLAlchemy](http://www.sqlalchemy.org/).
 
-+ **[MySQL](http://www.mysql.com/common/logos/logo-mysql-170x115.png)** - [MySQL](http://www.mysql.com) is the relational database management we use to create our relations.
+![MySQL](http://www.mysql.com/common/logos/logo-mysql-170x115.png)
++ **[MySQL](http://www.mysql.com)** - MySQL is the relational database management we use to create our relations.
 
 ## Data Modeling
 
