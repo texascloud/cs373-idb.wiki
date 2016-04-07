@@ -184,7 +184,7 @@ The timeline is a representation of games over a period of years.
 
 # Models and Tables
 
-![yUML](http://yuml.me/662ee5ae)
+![yUML](http://yuml.me/1546be4c.png)
 
 UML model diagram
 
