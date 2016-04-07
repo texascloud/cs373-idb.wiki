@@ -197,6 +197,7 @@ This model will contain both the developers and publishers of games with informa
 + ID - ID of the company. This variable self-increments.
 + Name - The name of the company.
 + Num_developed - The number of games this company has developed.
++ Image_url - The company logo from the IGDB API.
 + Num_published - The number of games this company has published.
 + Avg_rating - The average rating of all the games this company is associated with.
 + Year_founded - The year this company was founded.
@@ -222,18 +223,53 @@ The Game model contains information regarding all games. Currently, IGDB's API w
 
 ### Parameters
 
-+ ID - ID of the game object. The ID will self-increment as we add more values into the Game table.
++ Game_ID - ID of the game object. The ID will self-increment as we add more values into the Game table.
 + Name - Name of the game. The IGDB API also pulls information like alternate names for the game, which may be integrated in a future project release.
-+ Genre - The genre(s) of the game. This will be stored with a joining table or a string table in the future. Currently, we are storing them as a comma-delimited string for the sake of the models.py file and the tests.py file.
-+ Platform - The platform(s) the game was released on. This data is in a similar situation to genre because it is currently being stored as a string.
++ Image_URL - The image for the game.
 + Rating - The rating the game received. This rating is pulled from IGDB, just like the other information regarding games.
-+ Companies - The companies who developed and published the game. This information will be populated using a combination of the association table and the IGDB API. Currently, the model assumes that the association table is properly filled with the right IDs.
++ Release_Year - The year the game had came out.
++ Associated_Companies - The companies who developed and published the game. This information will be populated using a combination of the association table and the IGDB API.
++ Associated_Genres - The genres associated with the game. Like companies, the information  is populated using an associated table with the data retrieved from the IGDB API.
++ Associated_Platforms - The platforms the game was released on. This information is populated using a combination of the association table for platforms and games and the IGDB API.
 
-## Association Table
+## Genre Table
 
-The Association table will be the link for the many-to-many relationships between games and companies.
+The table which corresponds genre names to a specific genre ID.
+
+### Parameters
+
++ Genre_id - The ID of the genre which acts as the primary key.
++ Genre_Name - The name of the genre.
+
+## Platform Table
+
+The table which stores the platform names with a platform ID.
+
+### Parameters
++ Platform_id - The ID for the platform which is also the primary key.
++ Platform_Name - The name of the platform.
+
+## Game to Company Association Table
+
+The association table will be the link for the many-to-many relationships between games and companies.
 
 ### Parameters
 
 + Game_id - The ID of the game associated with this relationship.
 + Company_id - The ID of the company associated with this game.
+
+## Game to Genre Association Table
+
+The association table will be link for the many-to-many relationships between games and genres.
+
+### Parameters
++ Game_id - The ID of the game associated with this relationship.
++ Genre_id - The ID of the genre associated with this game.
+
+## Game to Platform Association Table
+
+The association table will be link for the many-to-many relationships between games and platforms.
+
+### Parameters
++ Game_id - The ID of the game associated with this relationship.
++ Platform_id - The ID of the platform associated with this game.
