@@ -26,7 +26,7 @@ The purpose of the RESTful API for the Games Observatory is to provide users a w
             "Zenimax Media",
             "Bethesda Softworks"
         ],
-        "consoles":[  
+        "platforms":[  
             "Microsoft Windows",
             "Playstation 3",
             "Xbox 360"
@@ -47,7 +47,7 @@ The purpose of the RESTful API for the Games Observatory is to provide users a w
         "publishers":[  
             "Sony Computer Entertainment"
         ],
-        "consoles":[  
+        "platforms":[  
             "Playstation 3"
         ],
         "year":2013,
@@ -81,7 +81,7 @@ The purpose of the RESTful API for the Games Observatory is to provide users a w
             "Zenimax Media",
             "Bethesda Softworks"
         ],
-        "consoles":[  
+        "platforms":[  
             "Microsoft Windows",
             "Playstation 3",
             "Xbox 360"
@@ -225,7 +225,7 @@ The Game model contains information regarding all games. Currently, IGDB's API w
 + ID - ID of the game object. The ID will self-increment as we add more values into the Game table.
 + Name - Name of the game. The IGDB API also pulls information like alternate names for the game, which may be integrated in a future project release.
 + Genre - The genre(s) of the game. This will be stored with a joining table or a string table in the future. Currently, we are storing them as a comma-delimited string for the sake of the models.py file and the tests.py file.
-+ Console - The console(s) the game was released on. This data is in a similar situation to genre because it is currently being stored as a string.
++ Platform - The platform(s) the game was released on. This data is in a similar situation to genre because it is currently being stored as a string.
 + Rating - The rating the game received. This rating is pulled from IGDB, just like the other information regarding games.
 + Companies - The companies who developed and published the game. This information will be populated using a combination of the association table and the IGDB API. Currently, the model assumes that the association table is properly filled with the right IDs.
 
