@@ -1,4 +1,4 @@
-## Binary Gamers ##
+## Who are we? ##
 
 **Joshua Hurt** - He is a computer science junior at the University of Texas at Austin, and the MVP - most valuable programmer - of this project. Despite the name, Josh is not hurt. In fact, he is the opposite of it. He cures his fellow programmers' broken hearts by using React magic with his database wizardry. He is known for his enthusiasm in the computer science field and space. He interned at NASA and had a very nice chat with Charlie Bolden, the director of NASA, in public, and, needless to say, Josh was completely "Boldened" by him.
 
