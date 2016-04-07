@@ -1,4 +1,4 @@
-[**Title**](https://github.com/CamelBackNotation/cs373-idb/wiki/Title)
+[**Home**](https://github.com/CamelBackNotation/cs373-idb/wiki/Home)
 
 [**Introduction**](https://github.com/CamelBackNotation/cs373-idb/wiki/Introduction)
 
