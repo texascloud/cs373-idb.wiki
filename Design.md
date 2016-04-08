@@ -248,7 +248,7 @@ The timeline is a representation of games over a period of years.
 ```
 
 ### Specific Timeline
-+ **URL:** findgamesfor.me/api/years/year
++ **URL:** findgamesfor.me/api/years/{year}
 + **Parameters:** year
 + **Type of Request:** GET 
 + **Description:** Allows the user to retrieve specific information about a year.
