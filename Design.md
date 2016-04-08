@@ -4,7 +4,7 @@ The purpose of the RESTful API for the Games Observatory is to provide users a w
 
 ## Games
 ### All Games Endpoint
-+ **URL:** findgamesfor.me/games
++ **URL:** findgamesfor.me/api/games
 + **Parameters:** None 
 + **Type of Request:** GET 
 + **Description:** Allows the user to retrieve a list of year information from the website in JSON file format.
@@ -12,91 +12,107 @@ The purpose of the RESTful API for the Games Observatory is to provide users a w
 *Sample Response:*
 
 ```
-[  
-    {  
-        "title":"Fallout 3",
-        "genre":[  
-            "Shooter",
-            "Role-Playing (RPG)"
-        ],
-        "developers":[  
-            "Bethesda Game Studios"
-        ],
-        "publishers":[  
-            "Zenimax Media",
-            "Bethesda Softworks"
-        ],
-        "platforms":[  
-            "Microsoft Windows",
-            "Playstation 3",
-            "Xbox 360"
-        ],
-        "year":2008,
-        "rating":87,
-        "id":1
-    },
-
-    {  
-        "title":"The Last of Us",
-        "genre":[  
-            "Adventure"
-        ],
-        "developers":[  
-            "Naughty Dog"
-        ],
-        "publishers":[  
-            "Sony Computer Entertainment"
-        ],
-        "platforms":[  
-            "Playstation 3"
-        ],
-        "year":2013,
-        "rating":93,
-        "id":2
-    }
+[
+  {
+    " Game": "Thief II: The Metal Age",
+    "Companies": [
+      "Eidos Interactive",
+      "Square Enix",
+      "Looking Glass Studios"
+    ],
+    "Genres": [
+      "Shooter"
+    ],
+    "Platforms": [
+      "Microsoft Windows"
+    ],
+    "Rating": 9.13,
+    "Year": 2000,
+    "game_id": 1
+  },
+  {
+    " Game": "Thief: The Dark Project",
+    "Companies": [
+      "Looking Glass Studios",
+      "Eidos Interactive",
+      "Square Enix"
+    ],
+    "Genres": [
+      "Shooter"
+    ],
+    "Platforms": [
+      "Microsoft Windows"
+    ],
+    "Rating": 8.39,
+    "Year": 1998,
+    "game_id": 2
+  },
+  {
+    " Game": "Thief: Deadly Shadows",
+    "Companies": [
+      "Ion Storm",
+      "Eidos Interactive",
+      "Square Enix"
+    ],
+    "Genres": [
+      "Shooter"
+    ],
+    "Platforms": [
+      "Microsoft Windows",
+      "Xbox"
+    ],
+    "Rating": 8.04,
+    "Year": 2004,
+    "game_id": 3
+  }
 ]
 ```
 
 ### Specific Game Endpoint
-+ **URL:** findgamesfor.me/games/{id}
++ **URL:** findgamesfor.me/api/games/{id}
 + **Parameters:** id of the game
 + **Type of Request:** GET 
 + **Description:** Allows the user to retrieve a specific game from the website in JSON file format.
 
 *Sample Response:*
 
-*Note: Assuming id = 2*
+*Note: Assuming id = 1*
 ```
-[  
-    {  
-        "title":"Fallout 3",
-        "genre":[  
-            "Shooter",
-            "Role-Playing (RPG)"
-        ],
-        "developers":[  
-            "Bethesda Game Studios"
-        ],
-        "publishers":[  
-            "Zenimax Media",
-            "Bethesda Softworks"
-        ],
-        "platforms":[  
-            "Microsoft Windows",
-            "Playstation 3",
-            "Xbox 360"
-        ],
-        "year":2008,
-        "rating":87,
-        "id":2
-    }
+[
+  {
+    "companies_to_url": [
+      {
+        "name": "Eidos Interactive",
+        "url": "/companies/4"
+      },
+      {
+        "name": "Square Enix",
+        "url": "/companies/26"
+      },
+      {
+        "name": "Looking Glass Studios",
+        "url": "/companies/3"
+      }
+    ],
+    "game_id": 1,
+    "genres": [
+      "Shooter"
+    ],
+    "image_url": "https://res.cloudinary.com/igdb/image/upload/t_cover_small/qagoforxr6tofvpmgy9g.png",
+    "name": "Thief II: The Metal Age",
+    "platforms": [
+      "Microsoft Windows"
+    ],
+    "rating": 9.13,
+    "year": 2000
+  }
 ]
 ```
 ## Companies
 Companies include both the developers who make games and the publishers who distribute them. Indie studios will not have a publisher.
 
 ### All Companies Endpoint
-+ **URL:** findgamesfor.me/companies
++ **URL:** findgamesfor.me/api/companies
 + **Parameters:** None
 + **Type of Request:** GET 
 + **Description:** Allows the user to retrieve a list of all companies from the website in JSON file format.
@@ -104,31 +120,28 @@ Companies include both the developers who make games and the publishers who dist
 *Sample Response:*
 
 ```
-[  
-    {  
-        "name":"Blizzard Entertainment",
-        "type":"Both",
-        "founded":1994,
-        "avg_rating":86,
-        "num_developed":27,
-        "num_published":25,
-        "id":1
-    },
-
-    {  
-        "name":"Bethesda Softworks",
-        "type":"Both",
-        "founded":1986,
-        "avg_rating":79,
-        "num_developed":10,
-        "num_published":66,
-        "id":2
-    }
+[
+  {
+    " Company": "Electronic Arts",
+    "Average Rating": 7.79,
+    "Number of Games Developed": 0,
+    "Number of Games Published": 11,
+    "Year Founded": 1982,
+    "company_id": 1
+  },
+  {
+    " Company": "BioWare",
+    "Average Rating": 8.6,
+    "Number of Games Developed": 6,
+    "Number of Games Published": 0,
+    "Year Founded": 1995,
+    "company_id": 2
+  },
 ]
 ```
 
 ### Specific Company Endpoint
-+ **URL:** findgamesfor.me/companies/{id}
++ **URL:** findgamesfor.me/api/companies/{id}
 + **Parameters:** id of the company
 + **Type of Request:** GET 
 + **Description:** Allows the user to retrieve a specific company from the website in JSON file format.
@@ -137,48 +150,137 @@ Companies include both the developers who make games and the publishers who dist
 
 *Note: Assuming id = 2*
 ```
-[  
-    {  
-        "name":"Blizzard Entertainment",
-        "type":"Both",
-        "founded":1994,
-        "avg_rating":86,
-        "num_developed":27,
-        "num_published":25,
-        "id":2
-    }
+[
+  {
+    "avg_rating": 8.6,
+    "company_id": 2,
+    "games_to_url": [
+      {
+        "name": "Baldur's Gate",
+        "url": "/games/5"
+      },
+      {
+        "name": "Baldur's Gate II: Shadows Of Amn",
+        "url": "/games/6"
+      },
+      {
+        "name": "Jade Empire: Special Edition",
+        "url": "/games/10"
+      },
+      {
+        "name": "Mass Effect",
+        "url": "/games/73"
+      },
+      {
+        "name": "Mass Effect 2",
+        "url": "/games/74"
+      },
+      {
+        "name": "Mass Effect 3",
+        "url": "/games/75"
+      }
+    ],
+    "image_url": "https://res.cloudinary.com/igdb/image/upload/t_thumb/kxhml6iozkzgm2ewt0lo.png",
+    "name": "BioWare",
+    "num_developed": 6,
+    "num_published": 0,
+    "year": 1995
+  }
 ]
 ```
 ## Timeline
 The timeline is a representation of games over a period of years.
 
-### Specific Timeline
-+ **URL:** findgamesfor.me/timeline/{startYear}-{endYear}
-+ **Parameters:** startYear (inclusive), endYear (inclusive)
+### All years
++ **URL:** findgamesfor.me/api/years
++ **Parameters:** None
 + **Type of Request:** GET 
-+ **Description:** Allows the user to retrieve a list the games between a specific period of time in JSON file format.
++ **Description:** Allows the user to retrieve a list of information about years.
 
 *Sample Response:*
 
-*Note: Assuming startYear = 2013 and endYear = 2014*
 
 ```
 [
-    {
-        "year": 2013,
-        "num_games": 2000,
-        "most_popular_genre": "FPS",
-        "avg_rating": 8.6,
-        "num_companies_founded": 5000
-    },
-            
-    {
-        "year": 2014,
-        "num_games": 1900,
-        "most_popular_genre": "RPG",
-        "avg_rating": 9.0,
-        "num_companies_founded": 3000
-    }
+  {
+    " Year": 1955,
+    "Average Rating": null,
+    "Most popular genre": null,
+    "Number of Companies Founded": 1,
+    "Number of Games": 0
+  },
+  {
+    " Year": 1979,
+    "Average Rating": null,
+    "Most popular genre": null,
+    "Number of Companies Founded": 2,
+    "Number of Games": 0
+  },
+  {
+    " Year": 1980,
+    "Average Rating": null,
+    "Most popular genre": null,
+    "Number of Companies Founded": 1,
+    "Number of Games": 0
+  },
+  {
+    " Year": 1982,
+    "Average Rating": null,
+    "Most popular genre": null,
+    "Number of Companies Founded": 4,
+    "Number of Games": 0
+  },
+  {
+    " Year": 1983,
+    "Average Rating": null,
+    "Most popular genre": null,
+    "Number of Companies Founded": 2,
+    "Number of Games": 0
+  },
+  {
+    " Year": 1984,
+    "Average Rating": null,
+    "Most popular genre": null,
+    "Number of Companies Founded": 1,
+    "Number of Games": 0
+  }
+]
+```
+
+### Specific Timeline
++ **URL:** findgamesfor.me/api/years/year
++ **Parameters:** year
++ **Type of Request:** GET 
++ **Description:** Allows the user to retrieve specific information about a year.
+
+*Sample Response:*
+
+*Note: Assuming startYear = 1990*
+
+```
+[
+  {
+    "avg_rating": 8.96,
+    "companies_to_url": [
+      {
+        "name": "Looking Glass Studios",
+        "url": "/companies/3"
+      },
+      {
+        "name": "Eidos Interactive",
+        "url": "/companies/4"
+      }
+    ],
+    "games_to_url": [
+      {
+        "name": "The Secret of Monkey Island",
+        "url": "/games/60"
+      }
+    ],
+    "most_popular_genre": "Adventure",
+    "num_games": 1,
+    "year_id": 1990
+  }
 ]
 ```
 
