@@ -10,6 +10,8 @@ We had difficulty setting up the docker environment using the python instruction
 
 ## Setting up Carina Docker
 
+*Note: Adapted from [this](https://getcarina.com/docs/tutorials/develop-a-python-web-application/#prerequisites)*
+
 We use Carina by Backspace to host our web app. You can create an account and get your cluster [here](https://getcarina.com).
 
 The following commands should work for Unix systems. We set up ours on OS X. If you are on a non-Unix based system, these commands will not work.
