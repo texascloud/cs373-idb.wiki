@@ -136,7 +136,7 @@ Companies include both the developers who make games and the publishers who dist
     "Number of Games Published": 0,
     "Year Founded": 1995,
     "company_id": 2
-  },
+  }
 ]
 ```
 
