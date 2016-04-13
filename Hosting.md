@@ -149,6 +149,8 @@ Hold on! You're not there yet! Now you just need one more step: setting up the d
 ./initDb.sh sqlite
 ```
 
+Special shoutout to Dark Ritual for sharing their fantastic script. To view their repo, click [here](https://github.com/dark-ritual/cs373-idb/tree/master/app/carina).
+
 ## Use it as a VM
 >**Warning:** if you are a future SWE student trying to do this on your IDB project, you can do this for your phase 1. However, since this does not allow you to set up your database, you'll still have to set up Carina as a docker instead of a VM. This is a temporary solution. Please beware of this fact.
 
