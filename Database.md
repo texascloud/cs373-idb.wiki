@@ -37,7 +37,7 @@ mysql.server stop
 
 or just go to System Preferences > MySQL > "Stop MySQL Server"
 
->**Tip:** use Spotlight Search and type in MySQL should show you MySQL in System Preferences
+>**Tip:** use Spotlight Search and type in MySQL and it should show you MySQL in System Preferences
 
 **Linux:**
 
