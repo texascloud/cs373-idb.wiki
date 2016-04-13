@@ -5,9 +5,9 @@
 Registering the Domain name was a relatively simple process using Namecheap. After registering the URL, all that was required was to add "A Record" linked to the IP of the Rackspace server. The only potential mishap at this point was not setting TTL of the domain to 20 minutes instead of "Automatic", which made it seem like the DNS was not actually updating due to an extremely long default TTL.
 
 ## Setting up Carina Docker
-> **Tip:** to make your app deploy as smoothly as possible, use the sample Python web app from Backspace as a template.
+> **Tip:** to make your app deploy as smoothly as possible, use the sample Python web app from Rackspace as a template.
 
-The Backspace tutorial is [here](https://getcarina.com/docs/tutorials/develop-a-python-web-application/#prerequisites).
+The Rackspace tutorial is [here](https://getcarina.com/docs/tutorials/develop-a-python-web-application/#prerequisites).
 
 We use Carina by Rackspace to host our web app. You can create an account and get your cluster [here](https://getcarina.com).
 
