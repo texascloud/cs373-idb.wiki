@@ -149,6 +149,8 @@ Hold on! You're not there yet! Now you just need one more step: setting up the d
 ./initDb.sh sqlite
 ```
 
+If your database somehow does not show up on your site, run initDb again.
+
 Special shoutout to Dark Ritual for sharing their fantastic script. To view their repo, click [here](https://github.com/dark-ritual/cs373-idb/tree/master/app/carina).
 
 ## Use it as a VM
