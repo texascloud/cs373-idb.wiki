@@ -4,17 +4,18 @@
 
 Registering the Domain name was a relatively simple process using Namecheap. After registering the URL, all that was required was to add "A Record" linked to the IP of the Rackspace server. The only potential mishap at this point was not setting TTL of the domain to 20 minutes instead of "Automatic", which made it seem like the DNS was not actually updating due to an extremely long default TTL.
 
-## Attempt
-
-We had difficulty setting up the docker environment using the python instructions located at <https://getcarina.com/docs/tutorials/develop-a-python-web-application/>. However, here is how you can set up your docker on the local machine.
-
 ## Setting up Carina Docker
+> **Tip:** to make your app deploy as smoothly as possible, use the sample Python web app from Backspace as a template.
 
-*Note: Adapted from [this](https://getcarina.com/docs/tutorials/develop-a-python-web-application/#prerequisites)*
+The Backspace tutorial is [here](https://getcarina.com/docs/tutorials/develop-a-python-web-application/#prerequisites).
 
 We use Carina by Backspace to host our web app. You can create an account and get your cluster [here](https://getcarina.com).
 
 The following commands should work for Unix systems. We set up ours on OS X. If you are on a non-Unix based system, these commands will not work.
+
+
+> **Warning:** we highly discourage setting your Virtual Box on a Linux machine as it might corrupt the OS and render it unusable. To get the best set-up experience, we strongly recommend using a Mac. If you don't have one, and it may sound absurd, please use a Windows machine to set up your docker. If you insist on setting it up on a Linux, you've been warned.
+
 
 Once you have downloaded your cluster, do the following commands to configure it
 
@@ -101,6 +102,7 @@ Then go to 192.168.99.100
 
 Once you’ve confirmed that the app runs on the local server, use the same setup for the directory of you app and declare your images ```$ declare -a images=(app db lb)```
 
+This is where your images are created, and one of the reasons to use Rackspace Python web app example as a template for you web app. Be sure to copy the files in the Python web app folder and leave them unchanged.
 
 Build and push your images to your docker repo
 
@@ -118,10 +120,38 @@ Run the application with ```$ docker-compose up```
 
 Make it visible by connecting to port 80 ```$ docker port pythonwebapp_lb 80```
 
+It should now show you an IP address. You can simply go there to view your application.
 
 To view your running docker processes, you can run ```docker ps -a``` to view them. If you want to remove a specific docker, run ```docker rm *<hashcode of docker>*```
 
-## Our Solution
+If you don't like copying and pasting commands as much as we do, a good friend of Binary Gamers, Dark Ritual, has gracefully shared their scripts for destroying the clusters, deploying your app, and setting up your database. The required files are in our repo. Please do copy all of the .yml and .sh files to your directory to run the scripts. The order of them should be the following.
+
+```
+./destroy.sh
+```
+
+This destroys your cluster and shuts down your site.
+
+However, because of the bad garbage collection of Carina, you may still have to manually remove them with ```docker rm```
+
+Once you make sure that no cluster is running, run
+
+```
+./deploy.sh
+```
+
+Hold on! You're not there yet! Now you just need one more step: setting up the database for Carina. The script supports MySQL and SQLite.
+
+```
+./initDb.sh mysql
+```
+```
+./initDb.sh sqlite
+```
+
+## Use it as a VM
+>**Warning:** if you are a future SWE student trying to do this on your IDB project, you can do this for your phase 1. However, since this does not allow you to set up your database, you'll still have to set up Carina as a docker instead of a VM. This is a temporary solution. Please beware of this fact.
+
 ![carina](http://s8.postimg.org/pw069t4md/Screenshot_2016_03_24_20_00_02.png)
 
 After spinning up a carina cluster called binarygames. We gained access to the cluster using the carina CLI tools which can be found at <https://github.com/getcarina/carina>.  These tools helped us manage our clusters and our access information at getcarina.com. This was really helpful when testing the application because we often needed to remove and test different containers within our particular cluster. 
@@ -140,4 +170,3 @@ We then exited and ran the container as headless using the ctrl+p and ctrl+q com
 `docker port binarygames 5000`
 
 This command returns a specific ip address that you can use to access your application. 
-
