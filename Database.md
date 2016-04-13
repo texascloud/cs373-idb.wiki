@@ -8,7 +8,7 @@ Here are the steps for MySQL installation.
 brew install mysql
 ```
 
-If you even need to uninstall it, do this:
+If you ever need to uninstall it, do this:
 ```
 brew uninstall mysql
 ```
