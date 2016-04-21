@@ -1,6 +1,6 @@
 # Using the Website
 
-### Navbar
+### Navigation Bar
 
 The navigation bar allows you to navigate between different pages quickly and easily. To go to another page, simply click on the text on the navbar.
 
@@ -16,6 +16,8 @@ This may not be confused with the search on the navigation bar. The filter, just
 ### Pages
 
 There are four main pages for our database: games, companies, years, and about. Users can click on words with dashed underline to view more information regarding the attribute. For example. games have information like the genre, the developer, and its release year. To learn more about the company, simply click on the company name and the app will take the user to the page for that company with all the games that it has involved in. Note that not every game and company has a picture. 
+
+The **About** contains information of Binary Gamers, the team behind Game Observatory. The page contains the responsibility of each member and a very short bio. To know more about our team, please visit the section [Binary Gamers](https://github.com/CamelBackNotation/cs373-idb/wiki/Binary-Gamers).
 
 ### API and Relations
 
