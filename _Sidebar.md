@@ -6,6 +6,8 @@
 
 [**Database**](https://github.com/CamelBackNotation/cs373-idb/wiki/Database)
 
+[**Usage**](https://github.com/CamelBackNotation/cs373-idb/wiki/Usage)
+
 [**Tools**](https://github.com/CamelBackNotation/cs373-idb/wiki/Tools)
 
 [**Hosting**](https://github.com/CamelBackNotation/cs373-idb/wiki/Hosting)
