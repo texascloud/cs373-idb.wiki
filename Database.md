@@ -59,7 +59,8 @@ mysql> exit
 ```
 
 ### MySQL Commands
-*Note: These commands are for the command line interface for MySQL*
+>**Note:** These commands are for the command line interface for MySQL
+
 Once in MySQL, you can list all databases by typing:
 ```
 mysql> show databases;
@@ -83,4 +84,10 @@ To create a table:
 ```
 mysql> create table <table_name> ([(attribute_name attribute_type)])
 ```
+
+To drop a table:
+```
+mysql> drop table <table_name>;
+```
+
 You can define more attributes such as AUTO_INCREMENT and PRIMARY KEY here as well. For further information on making tables, follow this link: [Creating Tables](https://dev.mysql.com/doc/refman/5.5/en/creating-tables.html)
