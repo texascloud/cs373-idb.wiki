@@ -6,7 +6,7 @@ The navigation bar allows you to navigate between different pages quickly and ea
 
 ### Search
 
-The search bar located right beneath the navigation bar. Once the search term is entered into the textbook, click the "SUBMIT" button to search the database. When there are multiple keywords, the search returns two sections: OR and AND. The OR section includes the results that have *a* match. The AND section includes the results that match all the keywords.
+The search bar located right beneath the navigation bar. Once the search term is entered into the textbook, click the "SUBMIT" button to search the database. When there are multiple keywords, the search returns two sections: OR and AND. The OR section includes the results that have *a* match. The AND section includes the results that match all the keywords. Search will search through most attributes, though many-to-many things such as platform and genre are not searchable currently.
 
 
 ### Filter
