@@ -14,7 +14,7 @@ For everyone on the team, games have been a fantastic source of fun and entertai
 
 + A user wants information about a company that developed a video game.
 + A user wants to learn more about a game they love.
-+ A user wants to what games a company published.
++ A user wants to see what games a company published.
 + A user would like to see dominant game genres over time.
 + A user would like to see rating trends over the years.
 + A user wants to fact check information about a specific game.
