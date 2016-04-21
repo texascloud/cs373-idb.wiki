@@ -6,7 +6,12 @@ The navigation bar allows you to navigate between different pages quickly and ea
 
 ### Search
 
-The search bar located right beneath the navigation bar. Once the search term is entered into the textbook, click the "SUBMIT" button to search the database
+The search bar located right beneath the navigation bar. Once the search term is entered into the textbook, click the "SUBMIT" button to search the database. When there are multiple keywords, the search returns two sections: OR and AND. The OR section includes the results that have *a* match. The AND section includes the results that match all the keywords.
+
+
+### Filter
+
+This may not be confused with the search on the navigation bar. The filter, just like the search field, requires the user to type in certain keyword and it filters the database in real time. For example, to filter games with the name "Halo," simply type in the word and the page will filter the games section. If there's no match, the page will be empty. To clear the filter, simply empty the filter section.
 
 ### Pages
 
