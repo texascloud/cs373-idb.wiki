@@ -11,7 +11,9 @@ The search bar located right beneath the navigation bar. Once the search term is
 
 ### Filter
 
-This may not be confused with the search on the navigation bar. The filter, just like the search field, requires the user to type in certain keyword and it filters the database in real time. For example, to filter games with the name "Halo," simply type in the word and the page will filter the games section. If there's no match, the page will be empty. To clear the filter, simply empty the filter section.
+This may not be confused with the search on the navigation bar. The filter, just like the search field, requires the user to type in certain keyword and it filters the database in real time. For example, to filter games with the name "Halo," simply type in the word and the page will filter the games section. If there's no match, the page will be empty. To clear the filter, simply empty the filter section. 
+
+*Note: Not all filters are fully-functional is the live build.*
 
 ### Pages
 
